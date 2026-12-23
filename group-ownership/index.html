@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticker Group Ownership</title>
+<meta name="description" content="Chi-Fang (Angel) Lin, senior product designer: case studies in multi-role B2B, fintech and AI products.">
+<link rel="icon" href="../images/bd0f80cd62c70d80483eaa6adcea5b3b.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Poppins:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#C0302A}a:hover{opacity:0.85}
+nav[aria-label="Main"] a{transition:color .2s ease}
+nav[aria-label="Main"] a:hover,nav[aria-label="Main"] a:focus-visible{color:#C0302A !important;opacity:1}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.num{font-family:Poppins,Roboto,system-ui,sans-serif}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:56px}
+.toc-link:hover{color:#141618 !important}
+@media (max-width: 1000px){.cs-toc{display:none}}
+</style>
+</head>
+<body>
+<div style="font-family: Roboto, system-ui, sans-serif; color: #141618; background: #FFFFFF">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; font-size: 17px">
+<a href="../" style="display: inline-flex; align-items: center; gap: 12px; font-family: Poppins, sans-serif; font-weight: 600; font-size: 24px; line-height: 1; color: #141618; text-decoration: none"><img src="../images/bd0f80cd62c70d80483eaa6adcea5b3b.webp" alt="" style="width: 40px; height: auto; flex: none">Chi-Fang Lin</a>
+<div style="display: flex; align-items: center; gap: 24px">
+<a href="../#work" style="color: #141618; text-decoration: none; padding: 10px 6px">work</a>
+<a href="https://drive.google.com/file/d/17r9X6phq6OI6zpfw78XW_LU7mzU1qTvM/view?usp=sharing" target="_blank" rel="noopener" style="color: #141618; text-decoration: none; padding: 10px 6px">résumé</a>
+</div>
+</nav>
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; gap: 40px; align-items: flex-start">
+<aside class="cs-toc" style="flex: 0 0 200px; position: sticky; top: 0; padding: 48px 0; box-sizing: border-box">
+<nav aria-label="On this page" style="display: flex; flex-direction: column; gap: 2px; font-size: 16px">
+<a href="#overview" class="toc-link" aria-current="location" style="display: block; padding: 8px 0; text-decoration: none; color: #C0302A">Overview</a>
+<a href="#impact" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Impact</a>
+<a href="#where-it-started" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Where it started</a>
+<a href="#the-hard-part" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">The hard part</a>
+<a href="#states-first" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">States first</a>
+<a href="#what-each-person-sees" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">What each person sees</a>
+<a href="#easier-to-find" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Easier to find</a>
+<a href="#one-set-of-rules" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">One set of rules</a>
+<a href="#where-is-my-transfer?" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Where is my transfer?</a>
+<a href="#looking-back" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Looking back</a>
+</nav>
+</aside>
+<main style="flex: 1 1 0; min-width: 0; max-width: 1040px; padding: 32px 0 96px; display: flex; flex-direction: column; gap: 80px">
+<img src="../images/7a14bcdefc3df04160f0fa4f25ab5cc0.png" alt="Three Group Role screens: the role list, selecting a user to transfer ownership to, and the Transfer Ownership confirmation" style="display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 14px">
+<section id="overview" style="display: flex; flex-direction: column; gap: 20px; margin-top: -32px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Redesign · Ticker · Groups</p>
+<h1 style="font-size: 48px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; max-width: 860px">Making ownership transfer clear, so owners always know where things stand</h1>
+<p style="font-size: 20px; line-height: 1.5; color: #3F4348; max-width: 760px">The first version of Groups was hard to use: features were hard to find and ownership transfer had no visible status. I redesigned the flow around clear states.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; padding: 20px 0; border-top: 1px solid #E8E5DF; border-bottom: 1px solid #E8E5DF; margin-top: 8px">
+<div><p style="font-size: 14px; color: #5A5E63">Role</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">Product designer</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Timeline</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">[X months, 2026]</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Team</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">1 PM, 1 engineer, 2 designers</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Platform</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">iOS</p></div>
+</div>
+</section>
+
+<section id="impact" style="background: #FBEDEA; border-radius: 18px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Impact</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 44px; font-weight: 600; line-height: 1; color: #C0302A">[METRIC]</p><p style="font-size: 16px; line-height: 1.45">[One number: transfers completed, groups without an active owner, or fewer group support tickets]</p></div>
+</div>
+</section>
+
+<section id="where-it-started" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Where it started</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Version one went straight from wireframes to build</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">To launch fast, Groups was built directly from wireframes. It shipped quickly, but users struggled with it.</p>
+</div>
+<div style="width: 100%; aspect-ratio: 16 / 8; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">The original Groups posting flow: a post composer, a confirmation dialog, then a native success alert</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 26px; font-weight: 600; color: #C0302A">01</p><p style="font-size: 16px; line-height: 1.55"><b>Hard to find.</b> Users often couldn’t find the feature they were looking for.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 26px; font-weight: 600; color: #C0302A">02</p><p style="font-size: 16px; line-height: 1.55"><b>A rough transfer.</b> Transfer ownership, the most basic owner action, was barely designed.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 26px; font-weight: 600; color: #C0302A">03</p><p style="font-size: 16px; line-height: 1.55"><b>No visible status.</b> Once a transfer started, nobody could tell where it stood.</p></div>
+</div>
+</section>
+
+<section id="principle" style="display: flex; flex-direction: column; gap: 12px; padding: 8px 0">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Design principle</p>
+<p class="num" style="font-size: 34px; line-height: 1.25; font-weight: 600; letter-spacing: -0.015em; max-width: 880px">“Ownership only moves when someone says yes, and everyone can see where it stands.”</p>
+</section>
+
+<section id="the-hard-part" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">The hard part</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">“Transfer ownership” sounds like one button</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">It’s a handshake between two people who are rarely online at once. Before drawing a screen, I had to answer six questions.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Who starts it?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">The owner, an admin, or both?</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Who can receive it?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Any member, or only people already helping run the group?</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Instant or a request?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Ownership is responsibility. It can’t be forced on anyone.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">What does everyone see while it’s pending?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Owner, recipient and members.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">How does it end?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Accepted, declined, canceled, or never answered.</p>
+</div>
+<div style="border: 2px solid #C0302A; padding: 21px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">What if the owner is gone?</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">If they haven’t logged in for [X] days, nobody is left to start a transfer.</p>
+</div>
+</div>
+</section>
+
+<section id="states-first" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">States first</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">I mapped every state before drawing a screen</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Each state has one label on the Your Role card, so owners, recipients and admins always know what’s happening.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px">
+<div style="flex: 1 1 150px; border: 1px solid #E8E5DF; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 15px; font-weight: 600">No request</p><p style="font-size: 13px; color: #5A5E63">Owner / Admin</p><p style="font-size: 13px; font-weight: 600; color: #C0302A">“Transfer Ownership”</p></div>
+<div aria-hidden="true" style="align-self: center; color: #5A5E63; font-size: 20px">→</div>
+<div style="flex: 1 1 150px; border: 1px solid #E8E5DF; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 15px; font-weight: 600">Transfer sent</p><p style="font-size: 13px; color: #5A5E63">Owner</p><p style="font-size: 13px; font-weight: 600; color: #C0302A">“Ownership Status”</p></div>
+<div aria-hidden="true" style="align-self: center; color: #5A5E63; font-size: 20px">→</div>
+<div style="flex: 1 1 150px; border: 1px solid #E8E5DF; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 15px; font-weight: 600">Waiting for a yes</p><p style="font-size: 13px; color: #5A5E63">Recipient</p><p style="font-size: 13px; font-weight: 600; color: #C0302A">“Ownership Pending”</p></div>
+<div aria-hidden="true" style="align-self: center; color: #5A5E63; font-size: 20px">→</div>
+<div style="flex: 1 1 150px; border: 1px solid #E8E5DF; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 15px; font-weight: 600">New owner</p><p style="font-size: 13px; color: #5A5E63">Everyone</p><p style="font-size: 13px; font-weight: 600; color: #C0302A">“Owner”</p></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px">
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 16px; font-size: 14px; line-height: 1.5"><b>Declined or canceled:</b> nothing changes.</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 16px; font-size: 14px; line-height: 1.5"><b>No answer in 14 days:</b> the request expires.</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 16px; font-size: 14px; line-height: 1.5"><b>Owner inactive [X]+ days:</b> an admin can petition, shown as “Awaiting Ownership”.</div>
+</div>
+</section>
+
+<section id="what-each-person-sees" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">What each person sees now</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Every role knows where things stand</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="border: 1px solid #E8E5DF; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C0302A">Owner</p>
+<p style="font-size: 18px; font-weight: 600">Send, track, cancel</p>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5160">After sending, the Your Role card shows Ownership Status. Status and cancel live in one pop-up.</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Owner: transfer, pending status and cancel</div>
+</div>
+<div style="border: 1px solid #E8E5DF; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C0302A">Recipient</p>
+<p style="font-size: 18px; font-weight: 600">One clear decision</p>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5160">A push, an in-app notification or the pending tag all open the same Accept / Deny screen, showing who moves where.</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Recipient: Accept or Deny</div>
+</div>
+<div style="border: 1px solid #E8E5DF; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #C0302A">Admin</p>
+<p style="font-size: 18px; font-weight: 600">A way in when the owner is gone</p>
+<p style="font-size: 15px; line-height: 1.55; color: #4A5160">After [X] days of owner inactivity, an admin can petition. The card reads Awaiting Ownership while the Ticker team reviews.</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Admin: Petition Ownership</div>
+</div>
+</div>
+</section>
+
+<section id="easier-to-find" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Features where users look</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Users stopped hunting for actions</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
+<p class="num" style="font-size: 15px; font-weight: 600; color: #C0302A">01</p>
+<h3 style="font-size: 22px; font-weight: 600">One place for role actions</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #3F4348">Role actions now start from the Your Role card on the Group Role page, where users already look for them. [PLACEHOLDER: what moved where, compared with v1]</p>
+</div>
+<div style="flex: 999 1 480px; aspect-ratio: 16 / 10; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Group Role page with the Your Role card</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
+<p class="num" style="font-size: 15px; font-weight: 600; color: #C0302A">02</p>
+<h3 style="font-size: 22px; font-weight: 600">Dead ends become next steps</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #3F4348">An owner who taps Leave Group sees why they can’t yet, with Transfer Ownership as the next step.</p>
+</div>
+<div style="flex: 999 1 480px; aspect-ratio: 16 / 10; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Leave Group leading into Transfer Ownership</div>
+</div>
+</div>
+</section>
+
+<section id="one-set-of-rules" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Thinking in systems</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">One card, one set of rules</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">A single role-change card</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Transfer, petition, accept and cancel all show one card: person, current role, arrow, new role. Users learn it once, and engineering builds one component instead of four dialogs.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Three PRDs, one answer each</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">The specs disagreed on who could receive ownership, where cancel lives, what “pending” is called, and whether petitions were in scope. I mapped every conflict and aligned the PM and engineering on one answer for each.</p>
+</div>
+</div>
+<div style="width: 100%; aspect-ratio: 16 / 7; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Role-change card used across transfer, petition, accept and cancel</div>
+</section>
+
+<section id="where-is-my-transfer?" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Before and after</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">“Where is my transfer?”</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">The same question, asked of both versions.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="width: 100%; aspect-ratio: 4 / 5; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">v1 after sending a transfer</div>
+<p style="font-size: 15px; line-height: 1.5"><b style="color: #A3341F">✕</b> v1: once a transfer was sent, there was no status to find.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="width: 100%; aspect-ratio: 4 / 5; background: #FBEDEA; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Your Role card showing Ownership Status</div>
+<p style="font-size: 15px; line-height: 1.5"><b style="color: #1F6B3A">✓</b> Now: the Your Role card shows Ownership Status; tap it to see or cancel.</p>
+</div>
+</div>
+</section>
+
+<section id="looking-back" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Looking back</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Design the states before the screens</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Once every ownership state was mapped, the screens followed, and the absent owner showed up as a gap on the map instead of a bug after launch.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; font-weight: 600">Map states first</h3><p style="font-size: 16px; line-height: 1.6; color: #3F4348">A state map is the fastest way to find the cases a wireframe skips.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; font-weight: 600">[PLACEHOLDER]</h3><p style="font-size: 16px; line-height: 1.6; color: #3F4348">One thing you’d do differently next time.</p></div>
+</div>
+</section>
+
+<a href="../training-certification/" style="box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 32px; border-radius: 16px; border: 1px solid #E8E5DF; color: #141618; text-decoration: none">
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C0302A">Next project</span><span class="num" style="font-size: 26px; font-weight: 600">Training &amp; Certification</span></span>
+<span style="font-size: 16px; font-weight: 600; color: #C0302A">View case study →</span>
+</a>
+</main>
+</div>
+<footer style="background: #FBEDEA; color: #141618">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #5A5E63">
+<p>© 2026 Angel (Chi-Fang) Lin</p>
+<div style="display: flex; gap: 24px"><a href="../#work" style="color: #141618; text-decoration: none; padding: 10px 0">← All work</a><a href="https://drive.google.com/file/d/17r9X6phq6OI6zpfw78XW_LU7mzU1qTvM/view?usp=sharing" target="_blank" rel="noopener" style="color: #141618; text-decoration: none; padding: 10px 0">Résumé</a></div>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc-link'));
+  function mark(id) {
+    links.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      a.setAttribute('aria-current', on ? 'location' : 'false');
+      a.style.color = on ? '#C0302A' : '#6B6F74';
+    });
+  }
+  links.forEach(function (a) { a.addEventListener('click', function () { mark(a.getAttribute('href').slice(1)); }); });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) mark(e.target.id); });
+  }, { rootMargin: '0px 0px -70% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('href').slice(1)); if (el) io.observe(el); });
+})();
+</script>
+</body>
+</html>

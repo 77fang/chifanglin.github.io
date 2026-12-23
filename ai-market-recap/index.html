@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ticker AI Market Recap</title>
+<meta name="description" content="Chi-Fang (Angel) Lin, senior product designer: case studies in multi-role B2B, fintech and AI products.">
+<link rel="icon" href="../images/bd0f80cd62c70d80483eaa6adcea5b3b.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Poppins:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#1F6B3F}a:hover{opacity:0.85}
+nav[aria-label="Main"] a{transition:color .2s ease}
+nav[aria-label="Main"] a:hover,nav[aria-label="Main"] a:focus-visible{color:#1F6B3F !important;opacity:1}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.num{font-family:Poppins,Roboto,system-ui,sans-serif}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:56px}
+.toc-link:hover{color:#141618 !important}
+@media (max-width: 1000px){.cs-toc{display:none}}
+</style>
+</head>
+<body>
+<div style="font-family: Roboto, system-ui, sans-serif; color: #141618; background: #FFFFFF">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; font-size: 17px">
+<a href="../" style="display: inline-flex; align-items: center; gap: 12px; font-family: Poppins, sans-serif; font-weight: 600; font-size: 24px; line-height: 1; color: #141618; text-decoration: none"><img src="../images/bd0f80cd62c70d80483eaa6adcea5b3b.webp" alt="" style="width: 40px; height: auto; flex: none">Chi-Fang Lin</a>
+<div style="display: flex; align-items: center; gap: 24px">
+<a href="../#work" style="color: #141618; text-decoration: none; padding: 10px 6px">work</a>
+<a href="https://drive.google.com/file/d/17r9X6phq6OI6zpfw78XW_LU7mzU1qTvM/view?usp=sharing" target="_blank" rel="noopener" style="color: #141618; text-decoration: none; padding: 10px 6px">résumé</a>
+</div>
+</nav>
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; gap: 40px; align-items: flex-start">
+<aside class="cs-toc" style="flex: 0 0 200px; position: sticky; top: 0; padding: 48px 0; box-sizing: border-box">
+<nav aria-label="On this page" style="display: flex; flex-direction: column; gap: 2px; font-size: 16px">
+<a href="#overview" class="toc-link" aria-current="location" style="display: block; padding: 8px 0; text-decoration: none; color: #1F6B3F">Overview</a>
+<a href="#impact" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Impact</a>
+<a href="#the-problem" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">The problem</a>
+<a href="#working-with-the-model" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Working with the model</a>
+<a href="#three-filters" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Three filters</a>
+<a href="#before-and-after" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Before and after</a>
+<a href="#designing-for-trust" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Designing for trust</a>
+<a href="#a-day-with-the-recap" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">A day with the recap</a>
+<a href="#looking-back" class="toc-link" aria-current="false" style="display: block; padding: 8px 0; text-decoration: none; color: #6B6F74">Looking back</a>
+</nav>
+</aside>
+<main style="flex: 1 1 0; min-width: 0; max-width: 1040px; padding: 32px 0 96px; display: flex; flex-direction: column; gap: 80px">
+<img src="../images/3ba557b1510cc3b290b2c5b9eb0681d6.png" alt="Pro version of the Market Recap with market story, driving factors and top movers" style="display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 14px">
+<section id="overview" style="display: flex; flex-direction: column; gap: 20px; margin-top: -32px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">New AI feature · Ticker · Social investing</p>
+<h1 style="font-size: 48px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">Deciding what an <span style="color: rgb(31, 107, 63)">AI market recap</span> should say, starting from what the model can say</h1>
+<p style="font-size: 20px; line-height: 1.5; color: #3F4348">A daily AI-written market brief. I worked with the AI engineer to define what the model could reliably produce, then used user analysis to decide what belongs in a daily recap and what becomes Pro.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; padding: 20px 0; border-top: 1px solid #E8E5DF; border-bottom: 1px solid #E8E5DF; margin-top: 8px">
+<div><p style="font-size: 14px; color: #5A5E63">Role</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">Product designer</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Timeline</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">[X months, 2026]</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Team</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">PM, AI engineer, [others]</p></div>
+<div><p style="font-size: 14px; color: #5A5E63">Platform</p><p style="font-size: 16px; font-weight: 600; margin-top: 4px">iOS</p></div>
+</div>
+</section>
+
+<section id="impact" style="background: #EAF3EC; border-radius: 18px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Impact</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 44px; font-weight: 600; line-height: 1; color: #1F6B3F">60%</p><p style="font-size: 16px; line-height: 1.45">of users who opened the recap read it to the end</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><p class="num" style="font-size: 44px; font-weight: 600; line-height: 1; color: #1F6B3F">3</p><p style="font-size: 16px; line-height: 1.45">filters every piece of content passed: model, user, plan</p></div>
+</div>
+<p style="font-size: 14px; color: #5A5E63">Source: in-app events, 26 Oct–30 Nov 2026, early rollout. 6 of 10 users who opened the recap, excluding team accounts, completed it. Small sample.</p>
+</section>
+
+<section id="the-problem" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">The problem</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">The prototype promised content the model couldn’t write</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Using our existing AI resources, the PM built an early prototype. Much of it, like weekly recaps, portfolio comparisons and sparklines, wasn’t something the model could actually generate.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Scope kept growing</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Each new idea assumed the AI could produce it on demand.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 17px; font-weight: 600">Nobody had checked the output</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">The design was ahead of what the model returned, and what each call would cost.</p>
+</div>
+</div>
+</section>
+
+<section id="principle" style="display: flex; flex-direction: column; gap: 12px; padding: 8px 0">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Design principle</p>
+<p class="num" style="font-size: 34px; line-height: 1.25; font-weight: 600; letter-spacing: -0.015em">“Treat the model’s output as a design constraint, not an afterthought.”</p>
+</section>
+
+<section id="working-with-the-model" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Working with the model</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">I brought the AI engineer in before designing</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Instead of asking “what should we show?”, I asked “what can the model reliably produce, and what does it cost?” We wrote the answers down before I drew a screen.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Step 1</p>
+<p style="font-size: 17px; font-weight: 600">Learn how it works</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">For example, the “what moved the market” tags are generated and ranked by how often they appear.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Step 2</p>
+<p style="font-size: 17px; font-weight: 600">List what’s reliable</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">We wrote down exactly what the model could produce every day, and what it couldn’t.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Step 3</p>
+<p style="font-size: 17px; font-weight: 600">Design with cost in mind</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Every call costs money, so we limited how far back users can browse old recaps.</p>
+</div>
+<div style="border: 1px solid #E8E5DF; padding: 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Step 4</p>
+<p style="font-size: 17px; font-weight: 600">Map output to UI</p>
+<p style="font-size: 15px; line-height: 1.5; color: #4A5160">Each field the model returns maps to one element. It returns a category per update, so each category gets its own icon.</p>
+</div>
+</div>
+<div style="width: 100%; aspect-ratio: 16 / 6; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Icon set: price shift, activity, sector and insight</div>
+</section>
+
+<section id="three-filters" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">How content earned its place</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Three filters, in order</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Every later decision started from real output.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; align-items: center">
+<div style="width: 100%; box-sizing: border-box; background: #EAF3EC; color: #141618; border-radius: 14px; padding: 22px 26px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-start">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 600; opacity: 0.85">Filter 1</p><p style="font-size: 19px; font-weight: 600">Can the model reliably produce it?</p><p style="font-size: 15px; line-height: 1.5; opacity: 0.9">With the AI engineer, we wrote down exactly what the model could generate every day.</p></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5"><p><b>Kept:</b> Market story, driving factors with sources, top movers, update categories</p><p><b>Cut:</b> Weekly recaps, portfolio vs. market comparisons, sparklines</p></div>
+</div>
+<div style="width: 84%; box-sizing: border-box; background: #D4E8DA; color: #141618; border-radius: 14px; padding: 22px 26px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-start">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 600; opacity: 0.85">Filter 2</p><p style="font-size: 19px; font-weight: 600">Do users want it every day?</p><p style="font-size: 15px; line-height: 1.5; opacity: 0.9">The recap lands at 6 PM, after the market closes, so it answers one question: what happened today? To decide what earns a spot, I combined user interviews and surveys, in-app usage data, competitors’ daily recaps, and what users posted and told us on Ticker. [PLACEHOLDER: how many interviews or surveys, and the period of usage data]</p></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5"><p><b>Kept:</b> Today’s biggest events: the market story, what drove it, and the top movers</p><p><b>Cut:</b> Content that’s useful but not daily. Not everything the model can write needs to be shown, so some was held back for now and some moved to Pro. [PLACEHOLDER: examples]</p></div>
+</div>
+<div style="width: 68%; box-sizing: border-box; background: #1F6B3F; color: #FFFFFF; border-radius: 14px; padding: 22px 26px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-start">
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px"><p style="font-size: 13px; font-weight: 600; opacity: 0.85">Filter 3</p><p style="font-size: 19px; font-weight: 600">Free or Pro?</p><p style="font-size: 15px; line-height: 1.5; opacity: 0.9">Deeper content became Pro. Pro sections show a blurred preview with a named unlock, so the free recap still feels complete and users see value before they’re asked to pay.</p></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5"><p><b>Kept:</b> Free: the full daily story</p><p><b>Pro:</b> Sector pulse, macro, earnings, what changed</p></div>
+</div>
+<p style="font-size: 14px; color: #5A5E63">↓ What’s left is the daily recap</p>
+</div>
+</section>
+
+<section id="before-and-after" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Before and after</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">From everything to what’s possible and useful</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="width: 100%; aspect-ratio: 4 / 5; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Early prototype with crowded header, source pills inside sentences and sparklines on every mover</div>
+<p style="font-size: 15px; line-height: 1.5"><b style="color: #A3341F">✕</b> Early prototype: tags inside sentences, a crowded header, two disclaimers.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="width: 100%; aspect-ratio: 4 / 5; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Final design with one AI banner, sources under each factor and logo-led movers</div>
+<p style="font-size: 15px; line-height: 1.5"><b style="color: #1F6B3A">✓</b> Final: one info line, sources on their own line, one AI disclosure.</p>
+</div>
+</div>
+</section>
+
+<section id="designing-for-trust" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Designing for trust</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Trustworthy without clutter</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
+<p class="num" style="font-size: 15px; font-weight: 600; color: #1F6B3F">01</p>
+<h3 style="font-size: 22px; font-weight: 600">One disclosure, visible sources, no advice</h3>
+<p style="font-size: 16px; line-height: 1.6; color: #3F4348">One AI disclosure instead of repeated labels, a source and time under each driving factor, and copy that describes the market without ever telling anyone what to buy.</p>
+</div>
+<div style="flex: 999 1 480px; aspect-ratio: 16 / 10; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Market Recap with an AI disclosure and a source under each driving factor</div>
+</div>
+</div>
+</section>
+
+<section id="a-day-with-the-recap" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">A day with the recap</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Designed around one daily moment</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">Because the recap is daily, each state of the day needed its own design.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 32px; height: 32px; border-radius: 16px; background: #1F6B3F; color: #FFFFFF; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center">1</span><span style="flex: 1; height: 2px; background: #E8E5DF"></span></div>
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Before 6 PM</p>
+<p style="font-size: 17px; font-weight: 600">Not ready yet</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Not-ready state: ready at 6 PM, with a notification opt-in</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 14px"><p style="font-size: 12px; font-weight: 600; color: #1F6B3F">What the user gets</p><p style="font-size: 14px; line-height: 1.5; margin-top: 4px">A clear time, and an opt-in to be told when it’s ready.</p></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 32px; height: 32px; border-radius: 16px; background: #1F6B3F; color: #FFFFFF; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center">2</span><span style="flex: 1; height: 2px; background: #E8E5DF"></span></div>
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">6 PM</p>
+<p style="font-size: 17px; font-weight: 600">Ready</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Ready notification</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 14px"><p style="font-size: 12px; font-weight: 600; color: #1F6B3F">What the user gets</p><p style="font-size: 14px; line-height: 1.5; margin-top: 4px">A notification when today’s recap lands.</p></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 32px; height: 32px; border-radius: 16px; background: #1F6B3F; color: #FFFFFF; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center">3</span><span style="flex: 1; height: 2px; background: #E8E5DF"></span></div>
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Free reader</p>
+<p style="font-size: 17px; font-weight: 600">The full daily story</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Free version with Pro sections blurred</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 14px"><p style="font-size: 12px; font-weight: 600; color: #1F6B3F">What the user gets</p><p style="font-size: 14px; line-height: 1.5; margin-top: 4px">Market story, drivers and top movers, complete on its own.</p></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: none; width: 32px; height: 32px; border-radius: 16px; background: #1F6B3F; color: #FFFFFF; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center">4</span><span style="flex: 1; height: 2px; background: #E8E5DF"></span></div>
+<p style="font-size: 13px; font-weight: 600; color: #5A5E63">Pro reader</p>
+<p style="font-size: 17px; font-weight: 600">The deeper layer</p>
+<div style="width: 100%; aspect-ratio: 3 / 4; background: #EAF3EC; border: 2px dashed #D9D5CD; border-radius: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #4A5160; font-size: 14px">Pro version with sector pulse, macro and earnings</div>
+<div style="background: #F3F3F1; border-radius: 10px; padding: 12px 14px"><p style="font-size: 12px; font-weight: 600; color: #1F6B3F">What the user gets</p><p style="font-size: 14px; line-height: 1.5; margin-top: 4px">Sector pulse, macro, earnings and what changed.</p></div>
+</div>
+</div>
+</section>
+
+<section id="looking-back" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Looking back</p>
+<h2 style="font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em">Read-through is strong; discovery is next</h2>
+<p style="font-size: 18px; line-height: 1.6; color: #3F4348">People who open the recap read it, but in the first weeks only about 2% of users opened it, and the “ready” notification rarely led to an open (2 of 34 within a day). Next I’d work on discovery and the daily habit loop.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; font-weight: 600">Start from the output</h3><p style="font-size: 16px; line-height: 1.6; color: #3F4348">Designing from what the model returns kept the scope honest and gave the team one shared spec.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; font-weight: 600">[PLACEHOLDER]</h3><p style="font-size: 16px; line-height: 1.6; color: #3F4348">One thing you’d do differently next time.</p></div>
+</div>
+</section>
+
+<a href="../group-ownership/" style="box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 32px; border-radius: 16px; border: 1px solid #E8E5DF; color: #141618; text-decoration: none">
+<span style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #1F6B3F">Next project</span><span class="num" style="font-size: 26px; font-weight: 600">Group Ownership</span></span>
+<span style="font-size: 16px; font-weight: 600; color: #1F6B3F">View case study →</span>
+</a>
+</main>
+</div>
+<footer style="background: #EAF3EC; color: #141618">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #5A5E63">
+<p>© 2026 Angel (Chi-Fang) Lin</p>
+<div style="display: flex; gap: 24px"><a href="../#work" style="color: #141618; text-decoration: none; padding: 10px 0">← All work</a><a href="https://drive.google.com/file/d/17r9X6phq6OI6zpfw78XW_LU7mzU1qTvM/view?usp=sharing" target="_blank" rel="noopener" style="color: #141618; text-decoration: none; padding: 10px 0">Résumé</a></div>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc-link'));
+  function mark(id) {
+    links.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      a.setAttribute('aria-current', on ? 'location' : 'false');
+      a.style.color = on ? '#1F6B3F' : '#6B6F74';
+    });
+  }
+  links.forEach(function (a) { a.addEventListener('click', function () { mark(a.getAttribute('href').slice(1)); }); });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) mark(e.target.id); });
+  }, { rootMargin: '0px 0px -70% 0px' });
+  links.forEach(function (a) { var el = document.getElementById(a.getAttribute('href').slice(1)); if (el) io.observe(el); });
+})();
+</script>
+</body>
+</html>
